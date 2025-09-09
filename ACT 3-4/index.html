@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batman: Arkham Knight</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">Batman: Arkham Knight</div>
+    <div class="nav-links">
+      <a href="#" onclick="showSlide('home')">Home</a>
+      <a href="#" onclick="showSlide('about')">About</a>
+      <a href="#" onclick="showSlide('characters')">Characters</a>
+      <a href="#" onclick="showSlide('story')">Story</a>
+    </div>
+    <div style="display: flex; gap: 10px;"> <!-- ✅ Added wrapper for 2 buttons -->
+      <button class="signin-btn" id="authBtn" onclick="openModal()">Sign In</button>
+      <button class="signin-btn" id="registerBtn" onclick="openRegisterModal()">Register</button> <!-- ✅ Added -->
+    </div>
+  </div>
+
+  <!-- Content Sections -->
+<div class="card active" id="home">
+  <h2>Batman: Arkham Knight</h2>
+  <div class="card-content" style="display: flex; flex-direction: column; gap: 20px;">
+
+    <!-- Main Image -->
+    <img 
+      src="https://assetsio.gnwcdn.com/batman_arkham_knight_2z6zHPk.jpg?width=1600&height=900&fit=crop&quality=100&format=png&enable=upscale&auto=webp" 
+      alt="Batman in Gotham" 
+      style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 10px;"
+    >
+
+    <!-- Description -->
+    <p>
+      Step into the shadows as the Dark Knight in <strong>Gotham’s final battle</strong>. 
+      Patrol the city, drive the Batmobile, and protect Gotham from chaos. 
+      The streets are overrun with enemies, but Batman is the last hope for justice.
+    </p>
+
+    <!-- Gameplay Features -->
+    <div style="background: #1a1a1a; padding: 15px; border-radius: 8px;">
+      <h3>Gameplay Features</h3>
+      <ul>
+        <li>Seamless open-world Gotham City to explore.</li>
+        <li>Drive the fully weaponized Batmobile in combat and high-speed chases.</li>
+        <li>Master FreeFlow combat with new moves and takedowns.</li>
+        <li>Team up with allies like Robin, Nightwing, and Catwoman in dual-play combat.</li>
+      </ul>
+    </div>
+
+    <!-- Storyline -->
+    <div style="background: #1a1a1a; padding: 15px; border-radius: 8px;">
+      <h3>Story Overview</h3>
+      <p>
+        The game follows <strong>Batman</strong> as he faces the ultimate threat to Gotham. 
+        <strong>Scarecrow</strong> unleashes a plan to spread fear toxin across the city, while 
+        the mysterious <strong>Arkham Knight</strong> leads a private army determined to destroy the Dark Knight once and for all. 
+        Old enemies return, alliances are tested, and Gotham’s fate hangs in the balance.
+      </p>
+    </div>
+
+    <!-- Release Info -->
+    <div style="background: #1a1a1a; padding: 15px; border-radius: 8px;">
+      <h3>Game Info</h3>
+      <table style="width: 100%; border-collapse: collapse; text-align: left;">
+        <tr style="border-bottom: 1px solid #333;">
+          <th style="padding: 8px;">Developer</th>
+          <td style="padding: 8px;">Rocksteady Studios</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #333;">
+          <th style="padding: 8px;">Publisher</th>
+          <td style="padding: 8px;">Warner Bros. Interactive Entertainment</td>
+        </tr>
+        <tr style="border-bottom: 1px solid #333;">
+          <th style="padding: 8px;">Release Date</th>
+          <td style="padding: 8px;">June 23, 2015</td>
+        </tr>
+        <tr>
+          <th style="padding: 8px;">Platforms</th>
+          <td style="padding: 8px;">PlayStation 4, Xbox One, Microsoft Windows</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+</div>
+
+  <div class="card" id="about">
+  <h2>About the Game</h2>
+  <div class="card-content" style="display: flex; flex-direction: column; gap: 20px;">
+
+    <!-- Main Image -->
+    <img 
+      src="https://cdn.mos.cms.futurecdn.net/ec9b667f646f7007cc3207e2cf6bd9f1-1200-80.jpg" 
+      alt="About Arkham Knight"
+      style="width: 100%; max-height: 400px; object-fit: cover; border-radius: 10px;"
+    >
+
+    <!-- Game Overview -->
+    <p>
+      <em>Batman: Arkham Knight</em> is the epic conclusion to Rocksteady’s <strong>Arkham Trilogy</strong>.  
+      The game introduces a fully open-world Gotham City with seamless transitions between rooftop gliding,  
+      street-level combat, and high-octane Batmobile chases. Gotham faces its darkest night as Batman confronts  
+      <strong>Scarecrow</strong>, the mysterious <strong>Arkham Knight</strong>, and a united army of villains.
+    </p>
+
+    <!-- Key Features -->
+    <div style="background: #1a1a1a; padding: 15px; border-radius: 8px;">
+      <h3>Key Highlights</h3>
+      <ul>
+        <li><strong>Batmobile Integration</strong> – Fully drivable with combat and puzzle-solving functions.</li>
+        <li><strong>Massive Open World</strong> – Explore all of Gotham City, larger and more detailed than ever before.</li>
+        <li><strong>Next-Gen Graphics</strong> – Powered by Unreal Engine, delivering cinematic realism.</li>
+        <li><strong>Team-Based Combat</strong> – Switch between Batman, Robin, Catwoman, and Nightwing in dual-play battles.</li>
+      </ul>
+    </div>
+
+    <!-- Legacy Section -->
+    <div style="background: #1a1a1a; padding: 15px; border-radius: 8px;">
+      <h3>Legacy of the Arkham Series</h3>
+      <p>
+        Following <strong>Batman: Arkham Asylum</strong> and <strong>Batman: Arkham City</strong>,  
+        this final entry completes the trilogy. Known for revolutionizing superhero games, the Arkham series set the standard for  
+        open-world action, combat fluidity, and narrative-driven gameplay.  
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<div class="card" id="characters">
+  <h2>Characters</h2>
+  <div class="card-content" style="max-height: 400px; overflow-y: auto; flex-direction: row;">
+
+    <!-- Batman -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.pinimg.com/474x/47/a4/e6/47a4e6e3dd0a66655cf94ffc03d257b4.jpg" alt="Batman" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Batman / Bruce Wayne</strong> – Gotham’s protector and the Dark Knight. A master detective, strategist, and fighter, he faces his greatest challenge in Arkham Knight.</p>
+    </div>
+
+    <!-- Oracle -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.redd.it/251km4g9atv91.jpg" alt="Oracle" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Oracle / Barbara Gordon</strong> – Batman’s ally and daughter of Commissioner Gordon. She provides intel and technical support.</p>
+    </div>
+
+    <!-- Robin -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.pinimg.com/474x/1d/de/91/1dde9121629a56cd8497ed2d97679602.jpg" alt="Robin" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Robin / Tim Drake</strong> – The current Robin, loyal and intelligent. He supports Batman throughout Gotham’s darkest hours.</p>
+    </div>
+
+    <!-- Nightwing -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqBXFPtiJzg7XS3_7shFnB6xQCsECWpzq-pw&s" alt="Nightwing" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Nightwing / Dick Grayson</strong> – The first Robin, now a skilled hero in his own right. He helps Batman confront Gotham’s enemies with agility and precision.</p>
+    </div>
+
+    <!-- Commissioner Gordon -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3_DQh8YL5gb0NlDXmFtdliKZYiRuSBMaUOg&s" alt="Commissioner Gordon" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Commissioner James Gordon</strong> – Gotham’s police commissioner, fighting to protect the city alongside Batman.</p>
+    </div>
+
+    <!-- Scarecrow -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq7L705hhjNsoCGvfu6h1aK5qV49m_2I5nhg&s" alt="Scarecrow" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Scarecrow / Dr. Jonathan Crane</strong> – The main antagonist, threatening Gotham with a fear toxin attack.</p>
+    </div>
+
+    <!-- Arkham Knight -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/f/f7/Arkham_Knight.png/150px-Arkham_Knight.png" alt="Arkham Knight" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Arkham Knight / Jason Todd</strong> – A militarized figure with a deep grudge against Batman, revealed to be the former Robin.</p>
+    </div>
+
+    <!-- Poison Ivy -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://live.staticflickr.com/4163/34384435321_11d1a133b2_b.jpg" alt="Poison Ivy" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Poison Ivy</strong> – The eco-terrorist who initially sides against Batman but later aids him in saving Gotham.</p>
+    </div>
+
+    <!-- Penguin -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.pinimg.com/736x/f6/08/d0/f608d0bcf8dda7fbbbfc7ab21816acd5.jpg" alt="Penguin" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Penguin / Oswald Cobblepot</strong> – A ruthless crime boss with deep connections to Gotham’s underworld.</p>
+    </div>
+
+    <!-- Two-Face -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.pinimg.com/736x/16/77/13/167713f119f9a24e3fa6da404149cc26.jpg" alt="Two-Face" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>Two-Face / Harvey Dent</strong> – The former district attorney turned criminal mastermind obsessed with duality and chance.</p>
+    </div>
+
+    <!-- Riddler -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFxjlAEup-pp6x-HQL2_azVRunz48m4N8Jgg&s" alt="Riddler" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>The Riddler / Edward Nigma</strong> – The puzzle-obsessed villain who challenges Batman with dangerous riddles and deathtraps.</p>
+    </div>
+
+    <!-- Joker -->
+    <div style="display: flex; gap: 15px; margin-bottom: 20px;">
+      <img src="https://i.redd.it/qreaqg7du3671.jpg" alt="Joker" style="width:120px; height:120px; border-radius:8px; object-fit:cover;">
+      <p><strong>The Joker</strong> – Though dead, his psychological influence continues to haunt Batman throughout the story.</p>
+    </div>
+
+  </div>
+</div>
+
+
+  <div class="card" id="story">
+    <h2>Story</h2>
+    <div class="card-content">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXLPEqnQX5a30coupqkuExu2XhnF_mwNCVEA&s" alt="Arkham Storyline" style="max-width: 100%; border-radius: 8px;">
+      <p>
+        Gotham City is plunged into chaos when the sinister Scarecrow returns with a deadly plan to release his fear toxin and hold the city hostage. 
+        As Scarecrow’s forces and Gotham’s most dangerous villains unite to take down Batman, a new enemy emerges — the mysterious Arkham Knight, 
+        whose personal vendetta against Batman threatens to unravel everything the Dark Knight has fought for.
+      </p>
+      <p>
+        Struggling with the psychological trauma caused by the Joker's lingering influence, Batman must rely on his detective skills, cutting-edge technology, 
+        and allies including Nightwing, Oracle, and Robin. Using the powerful Batmobile for the first time in combat, Batman battles through Gotham's streets 
+        and confronts his foes in an effort to stop Scarecrow’s apocalyptic plans.
+      </p>
+      <p>
+        Ultimately, he fights to save Gotham from destruction and reclaim the city he has sworn to protect.
+      </p>
+    </div>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()">&times;</button>
+      <h2>Sign In</h2>
+      <input type="email" id="email" placeholder="Email">
+      <input type="password" id="password" placeholder="Password">
+      <button onclick="signIn()">Sign In</button>
+    </div>
+  </div>
+
+  <!-- ✅ Added Register Modal -->
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeRegisterModal()">&times;</button>
+      <h2>Register</h2>
+      <input type="text" id="regName" placeholder="Full Name">
+      <input type="email" id="regEmail" placeholder="Email">
+      <input type="password" id="regPassword" placeholder="Password">
+      <button onclick="register()">Register</button>
+    </div>
+  </div>
+
+  <!-- ✅ Script placed at the bottom -->
+  <script>
+    let loggedIn = false;
+
+    function showSlide(id) {
+      document.querySelectorAll('.card').forEach(card => {
+        card.classList.remove('active');
+      });
+      document.getElementById(id).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function openModal() {
+      if (!loggedIn) {
+        document.getElementById("loginModal").classList.add("active");
+      } else {
+        logout();
+      }
+    }
+
+    function closeModal() {
+      document.getElementById("loginModal").classList.remove("active");
+    }
+
+    function openRegisterModal() { // ✅ Added
+      document.getElementById("registerModal").classList.add("active");
+    }
+
+    function closeRegisterModal() { // ✅ Added
+      document.getElementById("registerModal").classList.remove("active");
+    }
+
+    function signIn() {
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (!email || !password) {
+        alert("Please enter both email and password.");
+        return;
+      }
+
+      if (email === "admin@gmail.com" && password === "1234") {
+        alert("Welcome, Admin!");
+      } else {
+        alert("Signed in as: " + email);
+      }
+
+      loggedIn = true;
+      document.getElementById("authBtn").innerText = "Log Out";
+      closeModal();
+    }
+
+    function register() { // ✅ Added
+      const name = document.getElementById("regName").value.trim();
+      const email = document.getElementById("regEmail").value.trim();
+      const password = document.getElementById("regPassword").value.trim();
+
+      if (!name || !email || !password) {
+        alert("Please fill in all fields.");
+        return;
+      }
+
+      alert("Registered successfully as: " + name + " (" + email + ")");
+      closeRegisterModal();
+    }
+
+    function logout() {
+      loggedIn = false;
+      document.getElementById("authBtn").innerText = "Sign In";
+      alert("You have been logged out.");
+    }
+  </script>
+</body>
+</html>
